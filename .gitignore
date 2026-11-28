@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.DS_Store
+.venv/
+venv/
+# datasets downloaded or placed locally by the notebooks
+data/
+*.csv
+*.data
